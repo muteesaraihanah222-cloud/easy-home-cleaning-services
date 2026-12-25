@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muteesaraihanah222-cloud.github.io/easy-home-cleaning-services/sitemap.xml

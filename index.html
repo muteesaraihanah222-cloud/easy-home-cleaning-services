@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,3 +12,355 @@
 <meta property="og:title" content="EASY HOME CLEANING SERVICES">
 <meta property="og:description" content="Professional home cleaning, organisation and kitchen setup. Call 0773295700 to book.">
 <link rel="canonical" href="https://muteesaraihanah222-cloud.github.io/easy-home-cleaning-services/">
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f5f8f5;
+ color:#26352d;
+}
+header{
+ background:#075b3b;
+ color:white;
+ text-align:center;
+ padding:30px 15px;
+}
+header h1{margin:5px;font-size:30px}
+header p{margin:8px}
+nav{
+ background:#03452e;
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:18px;
+ padding:15px;
+}
+nav a{color:white;text-decoration:none;font-weight:bold}
+.hero{
+ background:linear-gradient(120deg,#075b3b,#27a36c);
+ color:white;
+ text-align:center;
+ padding:75px 20px;
+}
+.hero h2{font-size:35px}
+.hero p{font-size:18px}
+.btn{
+ display:inline-block;
+ background:#f7bd35;
+ color:#183c29;
+ padding:13px 22px;
+ border:0;
+ border-radius:6px;
+ text-decoration:none;
+ font-weight:bold;
+ cursor:pointer;
+ margin:5px;
+}
+section{max-width:1100px;margin:35px auto;padding:15px}
+h2{text-align:center;color:#075b3b}
+.services{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+ gap:20px;
+}
+.service{
+ background:white;
+ padding:25px;
+ border-radius:12px;
+ text-align:center;
+ box-shadow:0 3px 10px #d9e3dc;
+}
+.service h3{color:#075b3b}
+.price{color:#15804d;font-size:23px;font-weight:bold}
+.note{font-size:13px;color:#68756b}
+.booking{
+ background:white;
+ max-width:650px;
+ margin:auto;
+ padding:25px;
+ border-radius:12px;
+ box-shadow:0 3px 12px #d9e3dc;
+}
+input,select,textarea{
+ width:100%;
+ padding:13px;
+ margin:8px 0 17px;
+ border:1px solid #c5d0c8;
+ border-radius:6px;
+ font-size:15px;
+}
+label{font-weight:bold}
+button{cursor:pointer}
+.full{width:100%;margin:8px 0}
+.contact{
+ text-align:center;
+ background:#e3f3e9;
+ padding:30px;
+ border-radius:12px;
+}
+footer{
+ background:#03452e;
+ color:white;
+ text-align:center;
+ padding:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>EASY HOME CLEANING SERVICES</h1>
+<p>Your Home, Our Pride. Cleanliness Made Easy!</p>
+<p>Professional Cleaning | Home Organisation | Kitchen Set Up</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Our Services</a>
+<a href="#booking">Book Appointment</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>A CLEAN HOME IS A HAPPY HOME!</h2>
+<p>We organise, clean and transform your living spaces.</p>
+<p>Let us make your home beautiful, fresh and organised.</p>
+<a href="#booking" class="btn">BOOK OUR SERVICES</a>
+<a href="tel:0773295700" class="btn">CALL US</a>
+</div>
+
+<section id="services">
+<h2>OUR SERVICES AND PRICES</h2>
+
+<div class="services">
+
+<div class="service">
+<h3>WARDROBE ORGANISING</h3>
+<p>Arrange clothes, shoes and accessories
+for a neat and organised wardrobe.</p>
+<div class="price">UGX 50,000</div>
+<p class="note">Starting price</p>
+</div>
+
+<div class="service">
+<h3>DEEP HOUSE CLEANING</h3>
+<p>Thorough cleaning of bedrooms,
+living rooms, bathrooms and floors.</p>
+<div class="price">UGX 120,000</div>
+<p class="note">Starting price</p>
+</div>
+
+<div class="service">
+<h3>CARPET CLEANING</h3>
+<p>Professional cleaning to refresh
+your carpets and remove dirt.</p>
+<div class="price">UGX 40,000</div>
+<p class="note">Starting price per carpet</p>
+</div>
+
+<div class="service">
+<h3>KITCHEN SET UP</h3>
+<p>Arrange kitchen utensils, cabinets,
+storage spaces and kitchen equipment.</p>
+<div class="price">UGX 80,000</div>
+<p class="note">Starting price</p>
+</div>
+
+<div class="service">
+<h3>HOUSE ORGANISATION</h3>
+<p>Organise your home, storage,
+shelves, bedrooms and living spaces.</p>
+<div class="price">UGX 100,000</div>
+<p class="note">Starting price</p>
+</div>
+
+<div class="service">
+<h3>OFFICE CLEANING AND ORGANISATION</h3>
+<p>Professional office cleaning,
+desk arrangement and workspace organisation.</p>
+<div class="price">UGX 150,000</div>
+<p class="note">Starting price</p>
+</div>
+
+</div>
+
+<p class="note">
+Prices are estimates and may change depending
+on house size, carpet size and amount of work.
+Contact us for a final quotation.
+</p>
+</section>
+
+<section id="booking">
+<h2>BOOK AN APPOINTMENT</h2>
+<div class="booking">
+
+<form id="bookingForm">
+
+<label>Full Name</label>
+<input type="text" id="name"
+placeholder="Enter your full name" required>
+
+<label>Phone Number</label>
+<input type="tel" id="phone"
+placeholder="Your phone number" required>
+
+<label>Select Your Service</label>
+<select id="service" required>
+<option value="">Choose a service</option>
+<option value="Wardrobe Organising - UGX 50,000">
+Wardrobe Organising - UGX 50,000
+</option>
+<option value="Deep House Cleaning - UGX 120,000">
+Deep House Cleaning - UGX 120,000
+</option>
+<option value="Carpet Cleaning - UGX 40,000">
+Carpet Cleaning - UGX 40,000
+</option>
+<option value="Kitchen Set Up - UGX 80,000">
+Kitchen Set Up - UGX 80,000
+</option>
+<option value="House Organisation - UGX 100,000">
+House Organisation - UGX 100,000
+</option>
+<option value="Office Cleaning and Organisation - UGX 150,000">
+Office Cleaning and Organisation - UGX 150,000
+</option>
+</select>
+
+<label>Appointment Date</label>
+<input type="date" id="date" required>
+
+<label>Preferred Time</label>
+<input type="time" id="time" required>
+
+<label>Location / Home Address</label>
+<textarea id="address"
+placeholder="Enter your area, street, building or landmark"
+required></textarea>
+
+<button type="button" class="btn full"
+onclick="shareLocation()">
+SHARE MY CURRENT LOCATION
+</button>
+
+<p id="status" class="note">
+Click above to share your GPS location, or enter your address manually.
+</p>
+
+<label>Additional Instructions</label>
+<textarea id="message"
+placeholder="Describe any special cleaning requirements"></textarea>
+
+<button type="submit" class="btn full">
+SEND BOOKING ON WHATSAPP
+</button>
+
+</form>
+</div>
+</section>
+
+<section id="contact">
+<h2>CONTACT US</h2>
+<div class="contact">
+<h3>EASY HOME CLEANING SERVICES</h3>
+<p>For appointments and enquiries, call:</p>
+<h2>0773295700</h2>
+
+<a class="btn" href="tel:0773295700">CALL NOW</a>
+
+<a class="btn"
+href="https://wa.me/256773295700"
+target="_blank">
+WHATSAPP US
+</a>
+
+<p>We look forward to making your home beautiful!</p>
+</div>
+</section>
+
+<footer>
+<h3>EASY HOME CLEANING SERVICES</h3>
+<p>Your Home, Our Pride.</p>
+<p>Bookings: 0773295700</p>
+<p>© 2026 EASY HOME CLEANING SERVICES</p>
+</footer>
+
+<script>
+
+const businessNumber = "256773295700";
+
+document.getElementById("date").min =
+new Date().toISOString().split("T")[0];
+
+function shareLocation(){
+
+ const status = document.getElementById("status");
+
+ if(!navigator.geolocation){
+  status.innerText="Location sharing is not supported.";
+  return;
+ }
+
+ status.innerText="Getting your location...";
+
+ navigator.geolocation.getCurrentPosition(
+  function(position){
+
+   const lat=position.coords.latitude;
+   const lon=position.coords.longitude;
+
+   const map="https://www.google.com/maps?q="+lat+","+lon;
+
+   document.getElementById("address").value =
+   "GPS Coordinates: "+lat+", "+lon+
+   " | Map: "+map;
+
+   status.innerText="Location successfully added!";
+  },
+  function(){
+   status.innerText=
+   "Could not access location. Please enter your address manually.";
+  },
+  {enableHighAccuracy:true,timeout:15000}
+ );
+}
+
+document.getElementById("bookingForm").addEventListener(
+"submit",function(e){
+
+ e.preventDefault();
+
+ const name=document.getElementById("name").value;
+ const phone=document.getElementById("phone").value;
+ const service=document.getElementById("service").value;
+ const date=document.getElementById("date").value;
+ const time=document.getElementById("time").value;
+ const address=document.getElementById("address").value;
+ const message=document.getElementById("message").value;
+
+ const booking=
+ "NEW BOOKING - EASY HOME CLEANING SERVICES\n\n"+
+ "Customer Name: "+name+"\n"+
+ "Customer Phone: "+phone+"\n"+
+ "Service: "+service+"\n"+
+ "Appointment Date: "+date+"\n"+
+ "Appointment Time: "+time+"\n"+
+ "Customer Location: "+address+"\n"+
+ "Additional Instructions: "+message;
+
+ const whatsapp=
+ "https://wa.me/"+businessNumber+
+ "?text="+encodeURIComponent(booking);
+
+ window.open(whatsapp,"_blank");
+
+});
+
+</script>
+
+</body>
+</html>
